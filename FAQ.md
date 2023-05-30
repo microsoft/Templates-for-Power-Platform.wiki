@@ -2,3 +2,7 @@
 
 GIT tracks changes to text-based files. Performing a diff on an `.msapp` file is not supported, therefore we unpack those files using the [PAC CLI](https://github.com/MicrosoftDocs/power-platform/blob/main/power-platform/developer/cli/introduction.md) so that all changes are tracked and easily viewable on GitHub.
 
+
+### Connection references entities missing during import of unmanaged solution.
+
+Go to the flow's overview page. Click on Owners > Edit. Scroll down to `Embedded connection references` and remove all items under the `Other connection references` section. These are connection references not being used by your flow. Be cautious performing this action.
