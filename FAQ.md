@@ -11,5 +11,9 @@ Scroll down to `Embedded connection references` and remove all items under the `
 
 These connection references are not being used by your flow. 
 
+### Dependencies on entities and stuff not in your most recent edit of an app.
+
+The exported solution will contain the "live" version of your app. To promote your latest changes, you will need to go into the Solution Explorer > Select your app > Click the Ellipses > Details > Versions > Select the version you want to go along with the export.
+
 ----------------------------
 Be cautious performing any of these actions.
