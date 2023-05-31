@@ -9,8 +9,8 @@ mpa_SAPGoodsReceipt
 
 Then all entities within the solution should be prefixed with the above name.
 
-Canvas App - `mpa_SAPGoodsReceiptApp`
-ConnectionReference - `mpa_SAPGoodsReceiptSAPERP`
+ - Canvas App - `mpa_SAPGoodsReceiptApp`
+ - ConnectionReference - `mpa_SAPGoodsReceiptSAPERP`
 
 All Solutions entities should be prefixed with `mpa_{YourSolutionName}`
 
