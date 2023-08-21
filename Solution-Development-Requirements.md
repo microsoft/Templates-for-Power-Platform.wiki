@@ -20,4 +20,3 @@ All Solutions entities should be prefixed with `mpa_{YourSolutionName}`
  - - To promote your latest changes, you will need to go into the Solution Explorer > Select your app > Click the Ellipses > Details > Versions > Select the version you want to go along with the export.
  - If you are referencing something within a Base Pack or that already exists in a customer's environment, you need to ensure you are using that specific "Name", not the "Display Name".
  - Flows: If the flow already exists within the environment the solution is being installed into, then you do not need to include that flow within the solution. Referencing it via its unique "name" should work.
-
