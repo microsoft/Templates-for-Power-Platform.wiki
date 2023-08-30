@@ -2,7 +2,7 @@ These apps and flows exist within the `Admin Factory` solution within the`MPA - 
 
 [Link to Admin Factory Solution](https://make.preview.powerapps.com/environments/a36d2b30-c1ec-e56b-af81-b9303de57d0f/solutions/5509eb8a-db15-ee11-8f6e-00224808d407/objects/all?utm_source=github-microsoft-templates-for-power-platform-repo)
 
-## Solution Deployer App
+## App: Solution Deployer
 
 This application is a canvas app that is used to deploy solutions across enviornments.
 
@@ -18,7 +18,7 @@ Deploy `mpa_SAPBase` from `MPA - Base Dev` -> `MPA - Test`
 
 Deploy `mpa_SAPProcurement` from `MPA - App Dev` -> `MPA - Test`
 
-## `ReEnable All Suspended Flows Across All Environments` Flow
+## Flow: `ReEnable All Suspended Flows Across All Environments`
 
 This flow can be `DryRun` to view all flows across all enviornments that have been suspended by the Power Platform system. This is usually caused by a flow that errors out when ran for more than 90 days.
 
