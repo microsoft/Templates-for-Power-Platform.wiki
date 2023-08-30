@@ -37,3 +37,20 @@ The Power Platform may cache query results from your SAP system. This could mean
 - Turn off the flow and then turn it back on.
 
 ---
+
+### How to change an enviornment variables value for a managed solution.
+
+1) Change the variables value via the Default Solution
+2) Turn all flows off and then back on so the new value is used.
+
+Source: Third Bullet point on this page.
+[Use environment variables in solutions - Power Apps | Microsoft Learn](https://learn.microsoft.com/en-us/power-apps/maker/data-platform/environmentvariables#current-limitations)
+
+---
+
+### Managed Flow within a solution not turning On?
+
+1) Make sure the connection references are pointed at valid connections within your account.
+2) Double check and possibly delete the unmanaged layer ontop of that flow.
+
+---
