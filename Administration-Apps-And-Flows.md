@@ -8,7 +8,7 @@ These apps and flows exist within the `Admin Factory` solution within the`MPA - 
 
 This application is a canvas app that is used to deploy solutions across enviornments. 
 
-Usual Scenarios:
+**Expected Scenarios:**
 
 Deploy `mpa_SAPBase` from `MPA - Base Dev` -> `MPA - App Dev`
 
