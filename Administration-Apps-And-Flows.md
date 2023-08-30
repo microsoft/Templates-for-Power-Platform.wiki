@@ -6,7 +6,11 @@ These apps and flows exist within the `Admin Factory` solution within the`MPA - 
 
 ## Solution Deployer App
 
-This application is a canvas app that is used to deploy solutions across enviornments. 
+This application is a canvas app that is used to deploy solutions across enviornments.
+
+The source enviornment must contain the unmanaged version of the solution.
+
+The target environment is the environment where you'd like your managed version of the solution to be deployed into.
 
 **Expected Scenarios:**
 
@@ -15,10 +19,6 @@ Deploy `mpa_SAPBase` from `MPA - Base Dev` -> `MPA - App Dev`
 Deploy `mpa_SAPBase` from `MPA - Base Dev` -> `MPA - Test`
 
 Deploy `mpa_SAPProcurement` from `MPA - App Dev` -> `MPA - Test`
-
-The source enviornment must contain the unmanaged version of the solution.
-
-The target environment is the environment where you'd like your managed version of the solution to be deployed into.
 
 ## ReEnable All Suspended Flows Across All Environments Flow
 
