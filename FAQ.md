@@ -2,12 +2,6 @@
 
 ---
 
-### What is the Purpose of the `processCanvasApps` Flag During Downloads?
-
-GIT is designed to track changes in text-based files. However, it lacks support for performing a `diff` on `.msapp` files. To work around this, the `processCanvasApps` flag is used during the downloading process. This enables us to unpack the `.msapp` files using the [Power Platform CLI](https://github.com/MicrosoftDocs/power-platform/blob/main/power-platform/developer/cli/introduction.md). As a result, all changes become trackable and easily viewable in your GitHub repository.
-
----
-
 ### How to Resolve Missing Connection Reference Entities During Import of Unmanaged Solution?
 
 If you're facing this issue, perform the following steps:
@@ -31,14 +25,14 @@ The exported solution captures the "live" version of your app. To include your l
 
 ---
 
-### How to Deal With Dropdown Values or RFC Function Parameter Caching?
+### How to Deal with Dropdown Values or RFC Function Parameter Caching?
 
 The Power Platform may cache query results from your SAP system. This could mean that subsequent queries do not reflect the latest changes in SAP. To force a cache refresh:
 - Turn off the flow and then turn it back on.
 
 ---
 
-### How to change an enviornment variables value for a managed solution.
+### How to change an environment variables value for a managed solution.
 
 1) Change the variables value via the Default Solution
 2) Turn all flows off and then back on so the new value is used.
@@ -52,5 +46,11 @@ Source: Third Bullet point on this page.
 
 1) Make sure the connection references are pointed at valid connections within your account.
 2) Double check and possibly delete the unmanaged layer ontop of that flow.
+
+---
+
+### What is the Purpose of the `processCanvasApps` Flag During Downloads?
+
+GIT is designed to track changes in text-based files. However, it lacks support for performing a `diff` on `.msapp` files. To work around this, the `processCanvasApps` flag is used during the downloading process. This enables us to unpack the `.msapp` files using the [Power Platform CLI](https://github.com/MicrosoftDocs/power-platform/blob/main/power-platform/developer/cli/introduction.md). As a result, all changes become trackable and easily viewable in your GitHub repository.
 
 ---
